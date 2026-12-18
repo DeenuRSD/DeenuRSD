@@ -52,7 +52,7 @@ AI-powered workforce intelligence and facility monitoring for manufacturing, war
 ### GitHub stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DeenuRSD&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DeenuRSD&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DeenuRSD&layout=compact&theme=tokyonight&hide_border=true" />
   <br/>
   <img src="https://streak-stats.demolab.com?user=DeenuRSD&theme=tokyonight&hide_border=true" />
