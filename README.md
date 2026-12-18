@@ -1,4 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,100:1E1B4B&height=140&section=header&text=Deenu%20RS&fontSize=44&fontColor=F8FAFC&fontAlign=50&fontAlignY=42&desc=Founder%20%26%20MD%20%E2%80%94%20RED%20WINGSS%20TECHVERSE%20PRIVATE%20LIMITED&descSize=15&descAlign=50&descAlignY=72" width="100%" />
+## Deenu RS
+
+**Founder & Managing Director — RED WINGSS TECHVERSE PRIVATE LIMITED**
 
 **Full-stack & AI/ML engineer** building computer-vision products for industry.
 Founder of Tirupur's first deep-tech company, recognised by Startup India.
@@ -11,7 +13,7 @@ Founder of Tirupur's first deep-tech company, recognised by Startup India.
 
 **EYRA** — enterprise AI platform for workforce intelligence and facility monitoring.
 
-| | |
+| Capability | Details |
 |---|---|
 | **Vision** | Face-recognition attendance, Person Re-Identification across cameras, restricted-zone alerts |
 | **Operations** | Workforce productivity analytics, payroll integration, real-time dashboards |
