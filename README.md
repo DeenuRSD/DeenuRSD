@@ -8,21 +8,34 @@ Founder of Tirupur's first deep-tech company · Startup India recognised · Est.
 <p>
   <a href="https://www.redwingss.tech"><img src="https://img.shields.io/badge/redwingss.tech-0B0F19?style=flat-square&logo=googlechrome&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Tirupur,_India-0B0F19?style=flat-square&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/Open_to-Enterprise_projects-0B0F19?style=flat-square&logo=handshake&logoColor=white" />
+  <img src="https://img.shields.io/badge/Enterprise_projects-Open-0B0F19?style=flat-square&labelColor=0B0F19&color=16A34A" />
 </p>
 
 ---
 
 ### Featured projects
 
-| | Project | What it does | Built with |
-|:-:|---|---|---|
-| 01 | **EYRA** <br/><sub>Flagship product</sub> | Enterprise AI platform for workforce intelligence and facility monitoring — face-recognition attendance, Person Re-ID across cameras, restricted-zone alerts, productivity analytics, payroll integration. Runs on on-prem GPUs with no cloud dependency. | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,nodejs,express,prisma,postgres,redis,docker,pytorch,opencv&perline=6" height="64" /> |
-| 02 | **Auto-Debit EMI Platform** <br/><sub>Fintech · client build</sub> | EMI collection automation for a Tamil Nadu lender (two-wheeler, auto and home loans) — moves customers across many banks, including rural account holders, from manual netbanking to scheduled auto-debit. | <sub>Payments · Mandates · Dashboards</sub> |
-| 03 | **Studio Ops** <br/><sub>Mobile · client build</sub> | Private operations app for a media studio — tracks in-house crew and freelancers, camera and audio gear custody, event venues, editing pipeline and task assignment. Role-based access (super admin / admin / user), built for 100+ users. | <sub>Mobile · RBAC · Real-time</sub> |
-| 04 | **Aatral ERP** <br/><sub>Business software</sub> | ERP suite for running day-to-day business operations. | <sub>In development</sub> |
-| 05 | **redwingss.tech** <br/><sub>Company website</sub> | 3D, scroll-animated corporate site for RED WINGSS TECHVERSE. | <sub>3D · Motion design</sub> |
-| 06 | **Quantum Bytes Technologies** <br/><sub>Launch site</sub> | IoT brand launch page with an animated particle canvas, live countdown and team section. | <img src="https://skillicons.dev/icons?i=html,css,js" height="32" /> |
+#### EYRA &nbsp;<sub>`Flagship product`</sub>
+Enterprise AI platform for workforce intelligence and facility monitoring — face-recognition attendance, Person Re-ID across cameras, restricted-zone alerts, productivity analytics and payroll integration. Runs on on-prem GPUs with no cloud dependency.
+
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,nodejs,express,prisma,postgres,redis,docker,pytorch,opencv&perline=12" height="36" />
+
+#### Auto-Debit EMI Platform &nbsp;<sub>`Fintech` `Client build`</sub>
+EMI collection automation for a Tamil Nadu lender (two-wheeler, auto and home loans). Moves customers across many banks, including rural account holders, from manual netbanking to scheduled auto-debit.
+
+#### Studio Ops &nbsp;<sub>`Mobile` `Client build`</sub>
+Private operations app for a media studio — crew and freelancer management, camera and audio gear custody, event venues, editing pipeline and task assignment. Role-based access for 100+ users.
+
+#### Aatral ERP &nbsp;<sub>`Business software` `In development`</sub>
+ERP suite for running day-to-day business operations.
+
+#### redwingss.tech &nbsp;<sub>`Web` `3D`</sub>
+3D, scroll-animated corporate website for RED WINGSS TECHVERSE.
+
+#### Quantum Bytes Technologies &nbsp;<sub>`Web` `IoT brand`</sub>
+Launch page with an animated particle canvas, live countdown and team section.
+
+<img src="https://skillicons.dev/icons?i=html,css,js" height="36" />
 
 ---
 
@@ -43,9 +56,14 @@ Founder of Tirupur's first deep-tech company · Startup India recognised · Est.
 
 ### RED WINGSS TECHVERSE
 
-| AI Software | AI/ML Models | IoT Solutions | Cyber Security & Networking | Hardware Sales & Service | Business Development |
-|:-:|:-:|:-:|:-:|:-:|:-:|
-| Vision analytics, automation | Detection, recognition, prediction | Smart devices, industrial monitoring | Secure infrastructure | Supply & support | Tech consulting |
+| Service | Focus |
+|---|---|
+| **AI Software** | Vision analytics and process automation |
+| **AI/ML Models** | Custom detection, recognition and prediction models |
+| **IoT Solutions** | Smart devices and industrial monitoring |
+| **Cyber Security & Networking** | Secure infrastructure and network setup |
+| **Hardware Sales & Service** | Supply, installation and support |
+| **Business Development** | Technology consulting for growing businesses |
 
 ---
 
