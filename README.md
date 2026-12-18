@@ -38,6 +38,32 @@ AI-powered workforce intelligence and facility monitoring for manufacturing, war
   <img src="https://skillicons.dev/icons?i=django,flask,fastapi,raspberrypi,arduino,vercel,github,githubactions,vscode,figma&perline=10" />
 </p>
 
+### Deep-tech stack
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&pause=800&color=22D3EE&center=true&vCenter=true&width=600&lines=AI+%E2%80%A2+Computer+Vision+%E2%80%A2+LLMs+%E2%80%A2+Edge+%E2%80%A2+IoT" alt="Deep tech" />
+
+**Vision AI**<br/>
+<img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&logo=yolo&logoColor=white" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" /> <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=mediapipe&logoColor=white" /> <img src="https://img.shields.io/badge/Face%20Recognition-E11D48?style=for-the-badge" /> <img src="https://img.shields.io/badge/Person%20Re--ID-7C3AED?style=for-the-badge" />
+
+**ML & Deep Learning**<br/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" /> <img src="https://img.shields.io/badge/TensorFlow.js-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" /> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=white" /> <img src="https://img.shields.io/badge/NVIDIA%20CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
+
+**LLM & GenAI**<br/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" /> <img src="https://img.shields.io/badge/vLLM-30A2FF?style=for-the-badge" /> <img src="https://img.shields.io/badge/LM%20Studio-4338CA?style=for-the-badge" /> <img src="https://img.shields.io/badge/SGLang-0EA5E9?style=for-the-badge" /> <img src="https://img.shields.io/badge/OpenRouter-6366F1?style=for-the-badge&logo=openrouter&logoColor=white" /> <img src="https://img.shields.io/badge/Cursor%20AI-000000?style=for-the-badge&logo=cursor&logoColor=white" />
+
+**Real-time & Cloud-native**<br/>
+<img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+
+**Next-gen UI**<br/>
+<img src="https://img.shields.io/badge/Next.js%2015-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/React%2019-61DAFB?style=for-the-badge&logo=react&logoColor=white" /> <img src="https://img.shields.io/badge/Tailwind%20v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" /> <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" /> <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" />
+
+**Edge & IoT**<br/>
+<img src="https://img.shields.io/badge/On--prem%20GPU%20inference-76B900?style=for-the-badge&logo=nvidia&logoColor=white" /> <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" /> <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" /> <img src="https://img.shields.io/badge/IoT-0EA5E9?style=for-the-badge" />
+
+</div>
+
 ### What we do at RED WINGSS
 
 | Area | Focus |
